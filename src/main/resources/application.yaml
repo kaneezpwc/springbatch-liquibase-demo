@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: spring-batch
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/batch_demo
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: none # tables wont get created autoatically
+
+  batch:
+    job:
+      enabled: false
+    jdbc:
+      initialize-schema: always
+
+  liquibase:
+    enabled: true
+    change-log: classpath:db/changelog/db.changelog-master.xml
