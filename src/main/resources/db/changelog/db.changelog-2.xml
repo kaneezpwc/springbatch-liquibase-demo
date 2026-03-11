@@ -5,7 +5,7 @@
  http://www.liquibase.org/xml/ns/dbchangelog
  http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.3.xsd">
 
-    <changeSet id="3" author="Jeelan">
+    <changeSet id="3" author="Kaneez">
         <addColumn tableName="customer">
             <column name="age" type="INT"/>
         </addColumn>
